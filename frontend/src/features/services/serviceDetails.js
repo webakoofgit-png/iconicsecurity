@@ -1,0 +1,76 @@
+export const serviceDetails = {
+  '/services/security': {
+    theme: 'security',
+    image: '/images/security.webp',
+    introduction: 'Plan on-site security around the people, entrances and operations that matter to your property.',
+    focus: 'Security coverage by site',
+    offerings: [
+      ['Corporate security', 'Plan guard posts, visitor reception and access procedures for offices and business parks.'],
+      ['Industrial security', 'Define responsibilities at vehicle gates, loading areas and staff entrances.'],
+      ['Residential and commercial security', 'Plan coverage for lobbies, parking and shared areas.'],
+      ['Guard deployment and supervision', 'Define shifts, reporting responsibilities and handover procedures.'],
+      ['Access control and security technology', 'Coordinate personnel with site access procedures and surveillance systems.'],
+      ['Security consultation', 'Review entrances, operating hours and escalation needs before agreeing coverage.'],
+    ],
+    capabilities: [
+      ['Clear access procedures', 'Document entry rules and escalation contacts for each post.'],
+      ['Consistent shift handovers', 'Agree how staff record incidents, outstanding issues and follow-up.'],
+      ['Coverage that fits the premises', 'Identify which locations need a fixed post, patrol or periodic review.'],
+    ],
+  },
+  '/services/facility-management': {
+    theme: 'facility',
+    image: '/images/facility.webp',
+    introduction: 'Keep shared spaces clean, presentable and ready for use throughout the working day.',
+    focus: 'Services for the spaces you operate',
+    offerings: [
+      ['Housekeeping and cleaning', 'Set cleaning routines for workstations, washrooms and high-use areas.'],
+      ['Commercial facilities', 'Plan daily service around office hours, visitor traffic and events.'],
+      ['Industrial facilities', 'Define cleaning zones and responsibilities around site operating schedules.'],
+      ['Manpower and supervision', 'Agree staffing, task ownership and how work is reviewed.'],
+      ['Maintenance support', 'Set a process for reporting issues that need corrective attention.'],
+      ['Common areas', 'Create routines for lobbies, corridors, lifts and other shared spaces.'],
+    ],
+    capabilities: [
+      ['A schedule that fits your site', 'Match service frequency to occupancy and how each space is used.'],
+      ['Clear task ownership', 'Allocate work by zone, shift and recurring task.'],
+      ['Consistent handover', 'Record outstanding work and agree who follows it up.'],
+    ],
+  },
+  '/services/pest-control': {
+    theme: 'pest',
+    image: '/images/pest.webp',
+    introduction: 'Identify pest activity, understand where it starts and plan protection around your property.',
+    focus: 'From inspection to prevention',
+    offerings: [
+      ['Residential pest control', 'Assess pest activity in homes and shared residential areas.'],
+      ['Commercial and industrial pest control', 'Plan service around the layout, use and operating hours of the property.'],
+      ['Termite and rodent control', 'Review signs of activity, entry points and areas that need follow-up.'],
+      ['Cockroach and insect control', 'Identify affected areas and discuss the treatment approach for the site.'],
+      ['Preventive pest management', 'Identify recurring risk areas and agree a review schedule.'],
+    ],
+    capabilities: [
+      ['Inspect', 'Review affected areas, building access points and signs of pest activity.'],
+      ['Plan treatment', 'Agree the target pests, access arrangements and site-specific instructions.'],
+      ['Review and prevent', 'Check progress and identify practical measures to reduce recurrence.'],
+    ],
+  },
+  '/services/digital-security': {
+    theme: 'digital',
+    image: '/images/digital.webp',
+    introduction: 'Plan camera coverage, installation and ongoing support around what your site needs to see.',
+    focus: 'CCTV and surveillance capabilities',
+    offerings: [
+      ['CCTV installation', 'Plan camera placement for entrances, public areas and other agreed locations.'],
+      ['IP camera solutions', 'Review network and device requirements for connected cameras.'],
+      ['Digital surveillance systems', 'Define recording, playback and storage requirements for the site.'],
+      ['Camera monitoring', 'Agree which feeds need to be viewed and who needs access to them.'],
+      ['Maintenance and integration', 'Plan upkeep and assess how new devices fit with existing equipment.'],
+    ],
+    capabilities: [
+      ['Assess coverage', 'Identify viewing priorities and agree what each camera needs to cover.'],
+      ['Install and configure', 'Set up the agreed equipment and check viewing and recording before handover.'],
+      ['Hand over and maintain', 'Review access, operating instructions and maintenance responsibilities with your team.'],
+    ],
+  },
+};

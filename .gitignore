@@ -1,0 +1,5 @@
+/reel-review/
+/Iconic-Security-*.zip
+.env
+.env.*
+!.env.example

@@ -1,0 +1,19 @@
+.company-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.25rem; margin-block: 2rem; }
+.company-card, .company-note { background: #e9edf3; border-top: 3px solid var(--royal-navy); padding: clamp(1rem, 3vw, 1.75rem); }
+.company-card a { display: inline-block; margin-top: 1rem; text-underline-offset: .2em; }
+.company-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 50rem; margin-top: 2rem; }
+.company-form label { display: grid; gap: .45rem; font-weight: 600; }
+.company-form :is(input, select, textarea) { width: 100%; padding: .65rem .75rem; border: 1px solid #78899c; border-radius: .3rem; background: white; color: var(--navy); font: inherit; font-weight: 400; }
+.company-form textarea { resize: vertical; }
+.company-form-wide { grid-column: 1 / -1; }
+.company-form .button { justify-self: start; margin: 0; cursor: pointer; }
+.company-print { cursor: pointer; }
+
+@media (max-width: 38rem) {
+  .company-form { grid-template-columns: 1fr; }
+}
+@media print {
+  body:has(.company-print) :is(.site-header, .site-footer, .skip-link, .company-print, .company-card a) { display: none; }
+  .page:has(.company-print) { padding: 0; }
+  .page:has(.company-print) .company-card { break-inside: avoid; }
+}
