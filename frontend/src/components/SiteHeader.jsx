@@ -29,7 +29,9 @@ export function SiteHeader() {
   return (
     <header className="site-header" onKeyDown={closeOnEscape}>
       <div className="shell header-inner">
-        <Link to="/" className="wordmark" aria-label="Iconic Security home">ICONIC <span>SECURITY</span></Link>
+        <Link to="/" className="wordmark" aria-label="Iconic Security home">
+          <img src="/images/iconic%20security%20service/security4.jpeg" alt="Iconic Security" width="836" height="299" />
+        </Link>
         <button ref={menuButton} className="menu-toggle" type="button" aria-label={menuOpen ? 'Close menu' : 'Open menu'}
           aria-controls="site-navigation" aria-expanded={menuOpen}
           onClick={() => { setMenuOpen(!menuOpen); setServicesOpen(false); }}>
