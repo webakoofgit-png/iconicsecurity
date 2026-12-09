@@ -18,7 +18,7 @@ function Entries({ items, ordered = false, className }) {
 }
 
 export function ServiceDetail({ service }) {
-  const { theme, image, introduction, focus, offerings, capabilities } = serviceDetails[service.path];
+  const { theme, image, video, photos, introduction, focus, offerings, capabilities } = serviceDetails[service.path];
   const slug = service.path.slice(service.path.lastIndexOf('/') + 1);
   const enquiry = consultation.path + '?' + new URLSearchParams({ service: slug });
 
@@ -37,31 +37,44 @@ export function ServiceDetail({ service }) {
     <section className="detail-capabilities" aria-labelledby="detail-capabilities-title">
       <div className="shell">
         <h2 id="detail-capabilities-title">{theme === 'pest' ? 'How a site visit works' : 'How we plan your service'}</h2>
-        <Entries items={capabilities} ordered={theme === 'pest' || theme === 'digital'} className="detail-capability-list" />
+        <Entries items={capabilities} ordered={theme === 'pest' || theme === 'digital' || theme === 'facility'} className="detail-capability-list" />
       </div>
     </section>
   );
 
   return (
     <article className={'service-detail detail-' + theme}>
+      {video && <ServiceStory key={video} theme={theme} video={video} title={service.title} />}
       {theme === 'pest' ? <h1 className="detail-hidden-title">{service.title}</h1> : (
       <div className="detail-hero">
         <div className="detail-hero-media"><img src={image} alt="" width="765" height="509" fetchPriority="high" /></div>
         <div className="shell detail-hero-shell">
           <div className="detail-hero-copy">
             <Link className="detail-back" to="/services">All services</Link>
-            <h1>{service.title}</h1>
-            <p>{introduction}</p>
+            <h1>{theme === 'facility' ? 'Facility Management' : service.title}</h1>
+            <p>{theme === 'facility' ? 'Housekeeping, cleaning and facilities support for workplaces that need to stay ready for the day.' : introduction}</p>
             {theme === 'digital' && <p className="detail-camera-label"><Cctv size={19} aria-hidden="true" /> CCTV and IP camera systems</p>}
-            <a className="detail-jump" href="#offerings">View offerings <ArrowDown size={16} aria-hidden="true" /></a>
+            <div className="detail-hero-actions">
+              {theme === 'facility' && <Link className="button" to={enquiry}>{consultation.title}<ArrowUpRight size={17} aria-hidden="true" /></Link>}
+              <a className="detail-jump" href="#offerings">View offerings <ArrowDown size={16} aria-hidden="true" /></a>
+            </div>
           </div>
         </div>
       </div>
       )}
 
-      {theme !== 'security' && <ServiceStory key={theme} theme={theme} image={image} />}
+      {theme === 'digital' && <ServiceStory key={theme} theme={theme} image={image} />}
 
       {theme === 'pest' ? <>{capabilitiesSection}{offeringsSection}</> : <>{offeringsSection}{capabilitiesSection}</>}
+
+      {photos && (
+        <section className="shell detail-photos" aria-labelledby="detail-photos-title">
+          <h2 id="detail-photos-title">Our team in the field</h2>
+          <ul>{photos.map(({ src, alt }) => (
+            <li key={src}><img src={src} alt={alt} loading="lazy" decoding="async" /></li>
+          ))}</ul>
+        </section>
+      )}
 
       <section className="shell detail-related" aria-labelledby="detail-related-title">
         <h2 id="detail-related-title">Related services</h2>

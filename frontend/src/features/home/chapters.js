@@ -1,27 +1,28 @@
 import { services } from '../../app/navigation';
+import { serviceDetails } from '../services/serviceDetails';
 
 export const chapters = [
   {
     ...services[0],
     id: 'security',
     label: 'On-site protection',
-    image: '/images/security.webp',
-    imagePosition: 'center 62%',
+    image: serviceDetails[services[0].path].image,
+    imagePosition: 'center 36%',
     offerings: ['Corporate & industrial security', 'Guard deployment', 'Access control'],
   },
   {
     ...services[1],
     id: 'facility',
     label: 'Facility operations',
-    image: '/images/facility.webp',
-    imagePosition: 'center 58%',
+    image: serviceDetails[services[1].path].image,
+    imagePosition: 'center 30%',
     offerings: ['Commercial housekeeping', 'Common area maintenance', 'Facility supervision'],
   },
   {
     ...services[2],
     id: 'pest',
     label: 'Inspection & prevention',
-    image: '/images/pest.webp',
+    image: serviceDetails[services[2].path].image,
     imagePosition: 'center 54%',
     offerings: ['Residential & commercial pest control', 'Termite & rodent control', 'Preventive pest management'],
   },

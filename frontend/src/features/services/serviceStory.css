@@ -5,9 +5,9 @@
 .story-visual::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, #0a1514f5, #0a15144d 58%, #0a151425); }
 .story-copy { position: relative; min-height: clamp(20rem, 58vw, 28rem); display: grid; align-items: end; padding-block: 3rem; }
 .story-copy p { margin-top: .75rem; max-width: 43ch; }
-.story-pest { min-height: 320svh; }
-.story-pest .story-stage { position: sticky; top: 0; height: 100svh; }
-.story-pest video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.story-video { min-height: 320svh; }
+.story-video .story-stage { position: sticky; top: 0; height: 100svh; }
+.story-video video { display: block; width: 100%; height: 100%; object-fit: cover; }
 .story-facility { background: #eae3d8; color: #292218; }
 .story-facility .story-visual::after { background: linear-gradient(0deg, #f4ece1 2%, #f4ece1e8 22%, transparent 72%); }
 .story-facility .story-panel-1 img { object-position: 55% 60%; }
@@ -32,9 +32,9 @@
 .story-lens i { display: block; width: clamp(2rem, 9vw, 7rem); aspect-ratio: 1; border-radius: 50%; border: 2px solid #94d3ff; background: radial-gradient(circle at 40% 36%, #c5eaff, #275477 27%, #07182b 54%, #4198ca 56%, #07182b 62%); box-shadow: 0 0 1.8rem #4bafff66; }
 .story-lens i:first-child, .story-lens i:last-child { scale: .8; }
 @media (min-width: 60rem) and (min-height: 42rem) and (prefers-reduced-motion: no-preference) {
-  .service-story:not(.story-pest) .story-stage { position: relative; height: min(46rem, 100svh); overflow: hidden; }
-  .service-story:not(.story-pest) .story-panel { position: absolute; inset: 0; }
-  .service-story:not(.story-pest) .story-copy { height: 100%; padding-block: clamp(3rem, 7vw, 6rem); }
+  .service-story:not(.story-video) .story-stage { position: relative; height: min(46rem, 100svh); overflow: hidden; }
+  .service-story:not(.story-video) .story-panel { position: absolute; inset: 0; }
+  .service-story:not(.story-video) .story-copy { height: 100%; padding-block: clamp(3rem, 7vw, 6rem); }
 }
 @media (max-width: 40rem) {
   .story-lens { inset-inline: auto 12%; }

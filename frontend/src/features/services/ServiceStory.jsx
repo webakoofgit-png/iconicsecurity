@@ -18,13 +18,13 @@ const stories = {
   ],
 };
 
-export function ServiceStory({ theme, image }) {
+export function ServiceStory({ theme, image, video: videoSrc, title }) {
   const section = useRef(null);
   const stage = useRef(null);
   const [comparison, setComparison] = useState(50);
   useLayoutEffect(() => {
     const media = gsap.matchMedia();
-    if (theme === 'pest') {
+    if (videoSrc) {
       media.add({ active: 'all', reducedMotion: '(prefers-reduced-motion: reduce)' }, ({ conditions }) => {
         const video = stage.current.querySelector('video');
         const playback = { progress: 0 };
@@ -94,14 +94,13 @@ export function ServiceStory({ theme, image }) {
     }, section);
 
     return () => media.revert();
-  }, [theme]);
+  }, [theme, videoSrc]);
 
-  if (theme === 'pest') {
+  if (videoSrc) {
     return (
-      <section ref={section} id="pest-walkthrough" className="service-story story-pest" aria-label="Pest control video walkthrough">
+      <section ref={section} id={theme + '-walkthrough'} className="service-story story-video" aria-label={title + ' video walkthrough'}>
         <div ref={stage} className="story-stage">
-          <video src="/videos/pest-control.mp4" muted playsInline controls preload="auto"
-            aria-label="Pest control walkthrough" />
+          <video src={videoSrc} muted playsInline controls preload="auto" aria-label={title + ' walkthrough'} />
         </div>
       </section>
     );

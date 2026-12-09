@@ -1,7 +1,13 @@
 export const serviceDetails = {
   '/services/security': {
     theme: 'security',
-    image: '/images/security.webp',
+    video: '/videos/Security_personnel_protecting_co%E2%80%A6_8ec169f8.mp4',
+    image: '/images/iconic%20security%20service/security10.jpeg',
+    photos: [
+      { src: '/images/iconic%20security%20service/security7.jpeg', alt: 'Iconic Security uniform with the company’s shield badge' },
+      { src: '/images/iconic%20security%20service/security8.jpeg', alt: 'Security officer standing beside an Iconic Quick Response Team vehicle' },
+      { src: '/images/iconic%20security%20service/security9.jpeg', alt: 'Uniformed security officer beside the Quick Response Team vehicle' },
+    ],
     introduction: 'Plan on-site security around the people, entrances and operations that matter to your property.',
     focus: 'Security coverage by site',
     offerings: [
@@ -20,7 +26,14 @@ export const serviceDetails = {
   },
   '/services/facility-management': {
     theme: 'facility',
-    image: '/images/facility.webp',
+    video: '/videos/Housekeeping_employee_cleaning_h%E2%80%A6_3501f3a9.mp4',
+    image: '/images/housekeeping/housekeeping2.jpeg',
+    photos: [
+      { src: '/images/housekeeping/housekeeping1.jpeg', alt: 'Housekeeping staff cleaning floors and surfaces' },
+      { src: '/images/housekeeping/housekeeping3.jpeg', alt: 'Iconic housekeeping staff member in a building lobby' },
+      { src: '/images/housekeeping/housekeeping4.jpeg', alt: 'Three Iconic housekeeping team members in a commercial building' },
+      { src: '/images/housekeeping/housekeeping5.jpeg', alt: 'Two Iconic housekeeping staff members in a glass-lined corridor' },
+    ],
     introduction: 'Keep shared spaces clean, presentable and ready for use throughout the working day.',
     focus: 'Services for the spaces you operate',
     offerings: [
@@ -39,7 +52,11 @@ export const serviceDetails = {
   },
   '/services/pest-control': {
     theme: 'pest',
-    image: '/images/pest.webp',
+    video: '/videos/pest-control.mp4',
+    image: '/images/pest%20control/pest%207.jpeg',
+    photos: [
+      { src: '/images/pest%20control/pest%207.jpeg', alt: 'Iconic pest control technician carrying a sprayer beside a building' },
+    ],
     introduction: 'Identify pest activity, understand where it starts and plan protection around your property.',
     focus: 'From inspection to prevention',
     offerings: [

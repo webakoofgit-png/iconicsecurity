@@ -21,7 +21,7 @@
 
 .detail-security .detail-hero { background: #071624; color: #f5f7fa; }
 .detail-security .detail-hero-media { position: absolute; inset: 0; z-index: -1; }
-.detail-security .detail-hero-media img { object-position: center 60%; }
+.detail-security .detail-hero-media img { object-position: center 34%; }
 .detail-security .detail-hero-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #071624f5 5%, #071624ba 46%, #07162438 100%); }
 .detail-security .detail-hero-copy { display: flex; flex-direction: column; align-items: start; justify-content: end; min-height: min(40rem, 78svh); }
 
@@ -32,6 +32,10 @@
 
 .detail-pest { --detail-light: #eef2ec; --detail-ink: #18392d; --detail-muted: #3d5749; --detail-rule: #b5c6b8; }
 .detail-hidden-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.detail-photos { padding-block: 0 var(--detail-pad); }
+.detail-photos ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.detail-photos li { display: grid; place-items: center; background: color-mix(in srgb, var(--detail-rule) 22%, var(--detail-light)); border-radius: .65rem; overflow: hidden; max-width: 42rem; width: 100%; }
+.detail-photos img { display: block; width: 100%; height: clamp(13rem, 28vw, 20rem); object-fit: contain; }
 .detail-pest .detail-capabilities { background: #355748; color: #fff; }
 .detail-pest .detail-capabilities li { border-color: #b4c9bb; }
 
@@ -71,4 +75,59 @@
   .detail-security .detail-hero-media img { object-position: 66% center; }
   .detail-security .detail-hero-media::after { background: linear-gradient(0deg, #071624f5 8%, #0716247a 80%); }
   .service-detail .detail-offering-list, .detail-capability-list, .detail-related ul { grid-template-columns: 1fr; }
+}
+
+.detail-facility {
+  --detail-light: #faf8f3;
+  --detail-ink: #142d26;
+  --detail-muted: #455b52;
+  --detail-rule: #d0d9d1;
+}
+.detail-facility .detail-hero {
+  background: #e9eee7;
+  display: grid;
+  padding-block: clamp(2rem, 5vw, 5rem);
+}
+.detail-facility .detail-hero-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-area: 1 / 1;
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+}
+.detail-facility .detail-hero-media {
+  position: relative;
+  grid-area: 1 / 1;
+  inset: auto;
+  justify-self: end;
+  width: min(44%, 44rem);
+  margin-right: max(4vw, calc((100% - 82rem) / 2));
+  height: auto;
+  aspect-ratio: 5 / 4;
+  border-radius: 1rem;
+  box-shadow: 0 1.5rem 3rem #142d2629;
+}
+.detail-facility .detail-hero-media img { object-position: center 32%; }
+.detail-facility .detail-hero-copy { width: auto; min-height: auto; padding-block: 1rem; }
+.detail-facility h1 { font-size: clamp(2.8rem, 5.6vw, 6rem); line-height: .98; max-width: 10ch; }
+.detail-facility .detail-hero-copy > p { font-size: clamp(1.05rem, 1.5vw, 1.25rem); }
+.detail-facility .detail-hero-actions { display: flex; flex-wrap: wrap; gap: .65rem 1.25rem; align-items: center; margin-top: 1.75rem; }
+.detail-facility .detail-jump { margin: 0; }
+.detail-facility .detail-offering-list { gap: 1rem; }
+.detail-facility .detail-offering-list li { background: white; border: 1px solid var(--detail-rule); border-radius: .75rem; padding: clamp(1.2rem, 2.5vw, 2rem); }
+.detail-facility .detail-capabilities { background: #183b31; color: #fff; }
+.detail-facility .detail-capability-list { list-style-position: outside; padding-left: 1.35rem; }
+.detail-facility .detail-capability-list p { color: #deebe4; }
+.detail-facility .detail-photos { padding-block: var(--detail-pad); }
+.detail-facility .detail-photos ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.detail-facility .detail-photos img { object-fit: cover; aspect-ratio: 16 / 10; height: auto; }
+.detail-facility .detail-contact { background: #183b31; }
+
+@media (max-width: 54rem) {
+  .detail-facility .detail-hero { gap: 1.5rem; }
+  .detail-facility .detail-hero-shell { grid-area: 1 / 1; grid-template-columns: 1fr; }
+  .detail-facility .detail-hero-media { grid-area: 2 / 1; justify-self: center; width: 92%; max-width: 42rem; margin: 0; aspect-ratio: 16 / 10; }
+}
+@media (max-width: 35rem) {
+  .detail-facility .detail-photos ul { grid-template-columns: 1fr; }
 }
