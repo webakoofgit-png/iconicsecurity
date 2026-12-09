@@ -72,9 +72,12 @@
   .service-chapter .chapter-copy { width: 100%; justify-self: start; }
 }
 @media (max-width: 45rem) {
-  .hero-image img { object-position: 65% center; }
-  .hero-image::after { background: linear-gradient(0deg, #071421f5 8%, #071421a0 62%, #07142128); }
-  .hero-scroll { right: auto; left: 0; }
+  .hero-layout { display: grid; align-content: end; gap: 1.5rem; padding-block: clamp(8rem, 28svh, 16rem) 1.5rem; }
+  .hero-copy { min-width: 0; }
+  .hero-copy h1 { font-size: clamp(1.75rem, 7.5vw, 3.25rem); line-height: 1.06; overflow-wrap: anywhere; }
+  .hero-image img { object-position: 85% center; height: 100%; top: 0; }
+  .hero-image::after { background: linear-gradient(0deg, #071421 4%, #071421d6 42%, #07142170 73%, transparent); }
+  .hero-scroll { position: static; justify-self: start; }
   .home-intro, .proof-layout, .enquiry-layout { grid-template-columns: 1fr; }
   .home-principles ul { grid-template-columns: repeat(2, 1fr); }
   .home-news { flex-direction: column; align-items: start; }
