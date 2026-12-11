@@ -3,6 +3,18 @@ export const serviceDetails = {
     theme: 'security',
     video: '/videos/Security_personnel_protecting_co%E2%80%A6_8ec169f8.mp4',
     image: '/images/iconic%20security%20service/security10.jpeg',
+    eventPhotos: [
+      [7, 'Security team lined up outside a commercial building'],
+      [10, 'Four security team members standing outside a venue'],
+      [1, 'Four security team members in an event hall'],
+      [2, 'Security team assembled near an entrance'],
+      [3, 'Security team members standing beside a vehicle'],
+      [4, 'Security team lined up in a lobby'],
+      [5, 'Security team members on an event carpet'],
+      [6, 'Security team assembled outside an event venue'],
+      [8, 'Security staff grouped near the Boulevard entrance'],
+      [9, 'Security team assembled outdoors'],
+    ],
     photos: [
       { src: '/images/iconic%20security%20service/security7.jpeg', alt: 'Iconic Security uniform with the company’s shield badge' },
       { src: '/images/iconic%20security%20service/security8.jpeg', alt: 'Security officer standing beside an Iconic Quick Response Team vehicle' },

@@ -1,5 +1,5 @@
 .company-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.25rem; margin-block: 2rem; }
-.company-card, .company-note { background: #e9edf3; border-top: 3px solid var(--royal-navy); padding: clamp(1rem, 3vw, 1.75rem); }
+.company-card, .company-note { background: var(--blue-surface); border-top: 3px solid var(--royal-navy); padding: clamp(1rem, 3vw, 1.75rem); }
 .company-card a { display: inline-block; margin-top: 1rem; text-underline-offset: .2em; }
 .company-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 50rem; margin-top: 2rem; }
 .company-form label { display: grid; gap: .45rem; font-weight: 600; }

@@ -18,7 +18,7 @@ function Entries({ items, ordered = false, className }) {
 }
 
 export function ServiceDetail({ service }) {
-  const { theme, image, video, photos, introduction, focus, offerings, capabilities } = serviceDetails[service.path];
+  const { theme, image, video, photos, eventPhotos, introduction, focus, offerings, capabilities } = serviceDetails[service.path];
   const slug = service.path.slice(service.path.lastIndexOf('/') + 1);
   const enquiry = consultation.path + '?' + new URLSearchParams({ service: slug });
 
@@ -73,6 +73,20 @@ export function ServiceDetail({ service }) {
           <ul>{photos.map(({ src, alt }) => (
             <li key={src}><img src={src} alt={alt} loading="lazy" decoding="async" /></li>
           ))}</ul>
+        </section>
+      )}
+
+      {eventPhotos && (
+        <section className="detail-event-photos" aria-labelledby="detail-event-photos-title">
+          <div className="shell">
+            <h2 id="detail-event-photos-title">Event Security &amp; Bouncers</h2>
+            <p>Meet the teams providing on-site security at events and venues.</p>
+            <ul>{eventPhotos.map(([number, alt]) => (
+              <li key={number}>
+                <img src={`/images/iconic%20security%20service/bouncer${number}.jpeg`} alt={alt} loading="lazy" decoding="async" />
+              </li>
+            ))}</ul>
+          </div>
         </section>
       )}
 

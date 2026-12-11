@@ -1,10 +1,11 @@
 :root {
-  --navy: #0b1f35;
-  --royal-navy: #163b5c;
-  --off-white: #f5f7fa;
-  --silver: #b9c7d5;
-  --charcoal: #111820;
-  --electric-blue: #3686df;
+  --navy: #142854;
+  --royal-navy: #1848c2;
+  --off-white: #fbfdff;
+  --silver: #c5d7ee;
+  --charcoal: #132341;
+  --electric-blue: #2563eb;
+  --blue-surface: #edf5ff;
   --sand: #eae3d8;
   --forest: #355748;
   --heading-font: 'Space Grotesk', system-ui, sans-serif;
@@ -31,7 +32,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .skip-link { position: fixed; top: .75rem; left: .75rem; z-index: 5; transform: translateY(-200%); background: var(--off-white); color: var(--navy); padding: .5rem 1rem; }
 .skip-link:focus { transform: none; }
 
-.site-header, .site-footer { background: var(--navy); color: var(--off-white); }
+.site-header, .site-footer { background: var(--royal-navy); color: var(--off-white); }
 .site-header { position: relative; z-index: 2; border-bottom: 1px solid rgb(185 199 213 / .25); }
 .header-inner { min-height: 5rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
 .wordmark { display: inline-flex; max-width: 100%; flex: none; vertical-align: middle; }
@@ -46,8 +47,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 .service-menu li a { display: block; padding: .5rem .75rem; }
 .menu-toggle { display: none; min-width: 2.75rem; min-height: 2.75rem; place-items: center; padding: 0; }
 
-.button { display: inline-flex; align-items: center; justify-content: center; gap: .75rem; min-height: 2.75rem; padding: .5rem 1rem; background: var(--navy); color: var(--off-white); font-weight: 600; text-decoration: none; }
-.button:hover { background: var(--royal-navy); }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: .75rem; min-height: 2.75rem; padding: .5rem 1rem; background: var(--royal-navy); color: var(--off-white); font-weight: 600; text-decoration: none; }
+.button:hover { background: #103796; }
 .button-light { background: var(--off-white); color: var(--navy); }
 .button-light:hover { background: var(--silver); }
 .button:focus-visible { outline-color: var(--navy); }
@@ -61,14 +62,16 @@ ul { list-style: none; margin: 0; padding: 0; }
 .service-list li { border-top: 1px solid var(--silver); padding-block: 1rem; }
 .service-list a { text-underline-offset: .2em; }
 .service-list p { margin-top: .5rem; }
-.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; padding-block: 3rem; }
-.footer-grid p { margin-top: .75rem; max-width: 34ch; color: var(--silver); }
-.footer-grid h2 { font-size: 1rem; margin-bottom: .75rem; }
-.footer-grid li + li { margin-top: .35rem; }
+.site-footer { background: #123486; }
+.footer-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, .85fr); align-items: start; gap: 2rem clamp(1.5rem, 5vw, 5rem); padding-block: clamp(2rem, 4.5vw, 4rem); }
+.footer-grid p { margin-top: 1rem; max-width: 34ch; color: #dce9ff; }
+.footer-grid h2 { font-size: 1rem; margin-bottom: .9rem; padding-bottom: .65rem; border-bottom: 1px solid #ffffff35; }
+.footer-grid li + li { margin-top: .4rem; }
+.footer-grid nav a { display: inline-block; padding-block: .2rem; overflow-wrap: anywhere; }
 
 @media (max-width: 64rem) {
   .menu-toggle { display: grid; }
-  .navigation { display: none; position: absolute; inset: 100% 0 auto; background: var(--navy); padding: 1rem clamp(1rem, 4vw, 4rem) 1.5rem; max-height: 75dvh; overflow-y: auto; }
+  .navigation { display: none; position: absolute; inset: 100% 0 auto; background: var(--royal-navy); padding: 1rem clamp(1rem, 4vw, 4rem) 1.5rem; max-height: 75dvh; overflow-y: auto; }
   .navigation.is-open, .navigation > ul { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
   .navigation > ul > li > a { display: block; padding-block: .55rem; }
   .navigation .button { align-self: flex-start; margin-top: .75rem; }
@@ -76,7 +79,9 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 
 @media (max-width: 40rem) {
-  .service-list, .footer-grid { grid-template-columns: 1fr; }
+  .service-list { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 1rem; }
+  .footer-grid > div { grid-column: 1 / -1; }
 }
 
 
